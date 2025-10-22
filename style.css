@@ -1,0 +1,220 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #eef3ff;
+  color: #222;
+}
+
+.navbar{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #fff;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+      color: #0056d2;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a {
+text-decoration: none;
+  color: #333;
+  font-weight: 450;
+  font-size: 10px;
+}
+.navbuttons button1{
+    color: blue;
+    border: 1px solid blue;
+    border-radius: 20px;
+    gap: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+}
+.navbuttons button2{
+    border: 1px solid blue;
+    border-radius: 20px;
+    gap: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+    color: white;
+    background-color: rgb(0, 89, 255);
+    cursor: pointer;
+}
+button1:hover {
+    background-color: rgb(91, 91, 128);
+}
+.about-text{
+    background-color: #eef3ff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 60px;
+  gap: 40px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+    padding-bottom: 0;
+}
+.about-text h1{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.about-text p{
+    font-size: 10px;
+  
+    margin-bottom: 20px;
+    white-space: pre-line;
+    margin-bottom: 10px;
+    padding-bottom: 0;
+}
+
+.buttondown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap : 20px;
+  padding-top: 0;
+  margin-top: 0;
+}
+.buttondown buttondown1{
+  
+    border-radius: 20px;
+    gap: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+    color: white;
+    background-color: rgb(0, 89, 255);
+    cursor: pointer;
+    
+}
+.buttondown buttondown2{
+
+    border-radius: 20px;
+    gap: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+    color: white;
+    background-color: rgb(0, 89, 255);
+    cursor: pointer;
+}
+.image img{
+  display : block;
+  margin: 40px auto 0 auto;
+    border-radius: 30px;
+margin-left: 75px;
+border-radius: 30px;
+width : 80%;
+object-fit: cover;
+}
+.stats{
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px 0px;
+  border-radius:20px;
+  margin: 60px auto;
+  max-width: 1000px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  flex-wrap: wrap;
+  font-size: 10px;
+  margin-bottom: 20px;
+  
+}
+.start-item {
+  text-align: center;
+  width : 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+.stat-item h2 {
+ font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.stat-item p {
+  color: #666;
+  font-size: 0.9rem;
+  max-width: 180px;
+    font-size: 10px;
+     max-width: 130px;
+      text-align: center;
+      padding : 0;
+      display: inline-block;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fafafd;
+  padding: 40px 32px;
+  border-radius: 40px;
+}
+.bottompart button{
+  padding-top: 10px;
+}
+.bottompart button{
+    color: rgba(0, 0, 0, 0.932);
+    background: #fff;
+    border-radius: 24px;
+    border: 1px solid black;
+    padding: 8px 24px;
+    margin-top: 10px;
+    cursor: pointer;
+  margin-bottom: 34px;
+  
+}
+
+.bottompart h3{
+    width : 30ch;
+
+}
+.bottompart p{
+  font-size: 10px;
+  width : 57ch;
+}
+
+.imageclass img{
+  object-fit: cover;
+  width: 300px;
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius:40px;
+  -webkit-border-radius:40px;
+  -moz-border-radius:40px;
+  -ms-border-radius:40px;
+  -o-border-radius:40px;
+}
+
